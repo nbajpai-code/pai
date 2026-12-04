@@ -75,11 +75,11 @@ A comprehensive, curated list of resources for **Physical AI**, the next frontie
 ---
 
 ## 🔄 Dynamic Updates
-*Last Updated: 2026-11-26 18:00:18 UTC*
+*Last Updated: 2026-12-04 06:47:31 UTC*
 
 ### 📄 Latest Research (Arxiv)
-*   [Cairn: Object-Centric 3D Trajectory Priors for Steering Frozen VLAs](http://arxiv.org/abs/2611.34914v1) (2026-11-25)
-*   [FineDex: Bridging Fine-Grained Human-Object Interaction Generation to Dexterous Humanoid Manipulation](http://arxiv.org/abs/2611.34884v1) (2026-11-25)
-*   [RePace: Reasoning about Demonstration Speedup for Faster Vision-Language-Action Policies](http://arxiv.org/abs/2611.34864v1) (2026-11-25)
-*   [Toward Agentic Robotics: A Large-Scale Study of Harness Design for Robot-Use Agents](http://arxiv.org/abs/2611.34778v1) (2026-11-25)
-*   [A Failure-Driven Data Flywheel for Post-Training Vision-Language-Action Models](http://arxiv.org/abs/2611.34698v1) (2026-11-25)
+*   [Introspective Features for Failure Prediction in Vision-Language-Action Models](http://arxiv.org/abs/2612.06308v1) (2026-12-03)
+*   [RoboLINE: Learning Interaction-Aware Navigation from Egocentric Human Videos](http://arxiv.org/abs/2612.06297v1) (2026-12-03)
+*   [Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates](http://arxiv.org/abs/2612.06252v1) (2026-12-03)
+*   [QAPT: Question-Aware Path Tracing for Vision-Language Models](http://arxiv.org/abs/2612.06237v1) (2026-12-03)
+*   [RoboMo: Bridging Humanoid Motion Generation and Whole-Body Dynamics via a Motion-Tracker-Guided Differentiable World Model](http://arxiv.org/abs/2612.06159v1) (2026-12-03)
