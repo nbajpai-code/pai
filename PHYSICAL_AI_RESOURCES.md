@@ -75,11 +75,11 @@ A comprehensive, curated list of resources for **Physical AI**, the next frontie
 ---
 
 ## 🔄 Dynamic Updates
-*Last Updated: 2026-12-04 06:47:31 UTC*
+*Last Updated: 2026-12-11 00:56:05 UTC*
 
 ### 📄 Latest Research (Arxiv)
-*   [Introspective Features for Failure Prediction in Vision-Language-Action Models](http://arxiv.org/abs/2612.06308v1) (2026-12-03)
-*   [RoboLINE: Learning Interaction-Aware Navigation from Egocentric Human Videos](http://arxiv.org/abs/2612.06297v1) (2026-12-03)
-*   [Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates](http://arxiv.org/abs/2612.06252v1) (2026-12-03)
-*   [QAPT: Question-Aware Path Tracing for Vision-Language Models](http://arxiv.org/abs/2612.06237v1) (2026-12-03)
-*   [RoboMo: Bridging Humanoid Motion Generation and Whole-Body Dynamics via a Motion-Tracker-Guided Differentiable World Model](http://arxiv.org/abs/2612.06159v1) (2026-12-03)
+*   [Efficient Real-World RL Post-Training in OOD Environments](http://arxiv.org/abs/2612.15351v1) (2026-12-09)
+*   [WorldScape 3.0: Reality-Grounded Agentic World Models for Open-Ended Interaction](http://arxiv.org/abs/2612.15307v1) (2026-12-09)
+*   [Steer-S1: Scaling World-Action Models via Steerability Pretraining](http://arxiv.org/abs/2612.15277v1) (2026-12-09)
+*   [GeoAuto: Output-Level Geometry Supervision for Driving VLAs](http://arxiv.org/abs/2612.15210v1) (2026-12-09)
+*   [The Road to Physical AI in Wireless Networks](http://arxiv.org/abs/2612.15067v1) (2026-12-09)
