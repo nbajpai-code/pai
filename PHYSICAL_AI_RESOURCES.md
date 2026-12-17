@@ -75,11 +75,11 @@ A comprehensive, curated list of resources for **Physical AI**, the next frontie
 ---
 
 ## 🔄 Dynamic Updates
-*Last Updated: 2026-12-11 00:56:05 UTC*
+*Last Updated: 2026-12-17 14:47:01 UTC*
 
 ### 📄 Latest Research (Arxiv)
-*   [Efficient Real-World RL Post-Training in OOD Environments](http://arxiv.org/abs/2612.15351v1) (2026-12-09)
-*   [WorldScape 3.0: Reality-Grounded Agentic World Models for Open-Ended Interaction](http://arxiv.org/abs/2612.15307v1) (2026-12-09)
-*   [Steer-S1: Scaling World-Action Models via Steerability Pretraining](http://arxiv.org/abs/2612.15277v1) (2026-12-09)
-*   [GeoAuto: Output-Level Geometry Supervision for Driving VLAs](http://arxiv.org/abs/2612.15210v1) (2026-12-09)
-*   [The Road to Physical AI in Wireless Networks](http://arxiv.org/abs/2612.15067v1) (2026-12-09)
+*   [CommunityWeaver: Hierarchical Generation of Connected Indoor-Outdoor Communities for Embodied AI](http://arxiv.org/abs/2612.26777v1) (2026-12-16)
+*   [Can Astra Guide a VLA to Solve RoboMME? A Self-Evolving Harness for Memory-Dependent Manipulation](http://arxiv.org/abs/2612.26742v1) (2026-12-16)
+*   [Leaping Beyond the Teacher via Reinforced On-Policy Distillation for Robotic Manipulation](http://arxiv.org/abs/2612.26675v1) (2026-12-16)
+*   [Kernel-Guided Optimal Transport for Visual Token Compression in Vision-Language-Action Policies](http://arxiv.org/abs/2612.26459v1) (2026-12-16)
+*   [Digital World Models: Foresight on Cloud by Learning the Physics of Infrastructure](http://arxiv.org/abs/2612.26213v1) (2026-12-16)
