@@ -75,11 +75,11 @@ A comprehensive, curated list of resources for **Physical AI**, the next frontie
 ---
 
 ## 🔄 Dynamic Updates
-*Last Updated: 2026-12-17 14:47:01 UTC*
+*Last Updated: 2026-12-24 15:17:50 UTC*
 
 ### 📄 Latest Research (Arxiv)
-*   [CommunityWeaver: Hierarchical Generation of Connected Indoor-Outdoor Communities for Embodied AI](http://arxiv.org/abs/2612.26777v1) (2026-12-16)
-*   [Can Astra Guide a VLA to Solve RoboMME? A Self-Evolving Harness for Memory-Dependent Manipulation](http://arxiv.org/abs/2612.26742v1) (2026-12-16)
-*   [Leaping Beyond the Teacher via Reinforced On-Policy Distillation for Robotic Manipulation](http://arxiv.org/abs/2612.26675v1) (2026-12-16)
-*   [Kernel-Guided Optimal Transport for Visual Token Compression in Vision-Language-Action Policies](http://arxiv.org/abs/2612.26459v1) (2026-12-16)
-*   [Digital World Models: Foresight on Cloud by Learning the Physics of Infrastructure](http://arxiv.org/abs/2612.26213v1) (2026-12-16)
+*   [Re3D: Towards Agentic Spatial Reasoning via Recursive 3D-Guided Evolution from Videos](http://arxiv.org/abs/2612.39166v1) (2026-12-23)
+*   [Learning Multi-Style and Terrain-Aware Humanoid Locomotion via Adaptive Imitated Motion Primitives](http://arxiv.org/abs/2612.39146v1) (2026-12-23)
+*   [MARLIN-VLA: Motion-Aware Representation Learning with Intermediate-Layer Networks for Disturbed Docking](http://arxiv.org/abs/2612.39048v1) (2026-12-23)
+*   [LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence](http://arxiv.org/abs/2612.38897v1) (2026-12-23)
+*   [Predicting What Matters: Calibrated Action Risk for Accepting Latent Forecasts in Dynamic Robot Manipulation](http://arxiv.org/abs/2612.38688v1) (2026-12-23)
