@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "physai-toolkit"
+version = "1.0.0"
+description = "Physical AI Robotics Kinematics, Minimum-Jerk Trajectory, and ISO/TS 15066 VLA Safety Toolkit"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+physai-cli = "physai.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["physai*"]
