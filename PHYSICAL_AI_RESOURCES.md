@@ -75,11 +75,11 @@ A comprehensive, curated list of resources for **Physical AI**, the next frontie
 ---
 
 ## 🔄 Dynamic Updates
-*Last Updated: 2026-12-24 15:17:50 UTC*
+*Last Updated: 2026-12-31 15:54:27 UTC*
 
 ### 📄 Latest Research (Arxiv)
-*   [Re3D: Towards Agentic Spatial Reasoning via Recursive 3D-Guided Evolution from Videos](http://arxiv.org/abs/2612.39166v1) (2026-12-23)
-*   [Learning Multi-Style and Terrain-Aware Humanoid Locomotion via Adaptive Imitated Motion Primitives](http://arxiv.org/abs/2612.39146v1) (2026-12-23)
-*   [MARLIN-VLA: Motion-Aware Representation Learning with Intermediate-Layer Networks for Disturbed Docking](http://arxiv.org/abs/2612.39048v1) (2026-12-23)
-*   [LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence](http://arxiv.org/abs/2612.38897v1) (2026-12-23)
-*   [Predicting What Matters: Calibrated Action Risk for Accepting Latent Forecasts in Dynamic Robot Manipulation](http://arxiv.org/abs/2612.38688v1) (2026-12-23)
+*   [Do We Need Agents at Test Time? Rethinking Agentic Vision-and-Language Navigation](http://arxiv.org/abs/2612.49133v1) (2026-12-30)
+*   [SPINE: A 3D-Stacked, Private Near-Memory Architecture for On-Robot Multi-Rate VLA Inference](http://arxiv.org/abs/2612.48608v1) (2026-12-30)
+*   [When the Robot's Eye is Captured: Diagnosing and Suppressing Object-Anchored Visual Shortcuts in Deployed Robot Foundation Models](http://arxiv.org/abs/2612.48454v1) (2026-12-30)
+*   [Interject: Measuring the Value of Interrupting a Robot Policy](http://arxiv.org/abs/2612.48327v1) (2026-12-30)
+*   [AVeG: Agentic Generation of Verifiable and Task-Aware Simulation Environments for Embodied AI](http://arxiv.org/abs/2612.48312v1) (2026-12-30)
